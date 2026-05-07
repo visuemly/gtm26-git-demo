@@ -61,6 +61,12 @@ function setup() {
 function draw() {
 	noStroke()
 	circle(random(width),random(height),random(0.1,10))
+
+
+	if(mouseIsPressed){
+		background(0,15)
+		circle(mouseX,mouseY,random(20))
+	}
 	
 }
 </script>
